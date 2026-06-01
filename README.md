@@ -1,2 +1,2 @@
 # ExerciciosJS
-sobre os exercicios
+Atividades.JS
